@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="envelope" onclick="toggleOpen(this)">
+<div class="letter">
+  <p>
+HAPPPY VALENTINESS DAYS MY LOVE :)) we been together for 2 whole valaentines and you are my favourite valentine ever i love you more every day and day . I love you not just today but every day. I am sorry i didnt do much this time its really shitty of me i have been occupied but  with what coding skills i have accuqired tried making you this letter website sort of thing i saw on reels.(its been 1 hour and it still doesnt work)(ok even chatgpt cant fix this god knows how i am doing this for a future).i love you so much evelyn,everyday i pray for you to be hugged by me and god tightly and make you happy all the time. I still smile because of you, I keep going because of you, I feel seen because of you. You matter to me more than you could ever think of. I love you from the bottom of my heart and every part of my body. no matter what i always just want you.  
+<br><br>
+-Your Forever Valentine
+  </p>
+</div>
+
+  <p class="hint">Tap the letter 💕</p>
+</div>
+
+<script>
+function toggleOpen(el) {
+  el.classList.toggle("open");
+  if (el.classList.contains("open")) {
+    createHearts();
+  }
+}
+
+function createHearts() {
+  for (let i = 0; i < 10; i++) {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = 2 + Math.random() * 2 + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 4000);
+  }
+}
+</script>
+
+</body>
+</html>
